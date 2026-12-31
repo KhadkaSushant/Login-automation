@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Pytest / Reports
+.pytest_cache/
+reports/
+screenshots/
+*.html
